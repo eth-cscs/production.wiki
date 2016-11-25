@@ -1,7 +1,7 @@
 ## Set up EasyBuild environment:
 
 ```
-module load EasyBuild
+module load EasyBuild-cscs
 ```
 
 The default prefix will under $HOME/_system-name_ (such as 'daint'). 
