@@ -25,7 +25,7 @@ The `EasyBuild-custom` module depends on two environment variables `EASYBUILD_PR
 
 The variable `EB_CUSTOM_REPOSITORY` is unset when the `EasyBuild-custom` module is unloaded. 
 
- ## Changing the default installation folder and Easybuild repository:
+## Changing the default installation folder and Easybuild repository:
 
 * You can override the default installation folder by setting the `EASYBUILD_PREFIX` variable before loading  the `EasyBuild-custom` module
 ````
