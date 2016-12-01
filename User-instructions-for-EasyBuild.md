@@ -31,7 +31,6 @@ The variable `EB_CUSTOM_REPOSITORY` is unset when the `EasyBuild-custom` module 
 ````
 $ export EASYBUILD_PREFIX =/your/preferred/installation/folder
 $ module load `EasyBuild-custom`
-
 ```
 * You can override the default CSCS repository folder by setting the `EB_CUSTOM_REPOSITORY` variable before loading the `EasyBuild-custom` module
 ````
