@@ -58,7 +58,7 @@ $ module use $HOME/easybuild/system/modules/all
 $ module load Module/version
 ``` 
 
-## Sharing modules with to your group
+## Sharing modules with your group
 
 * By default the `EASYBUILD_PREFIX` is set to a folder inside your $HOME folder is not readable by other users
   * Therefore you need to allow read-only access to others:
