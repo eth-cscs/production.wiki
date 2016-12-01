@@ -11,11 +11,11 @@ $ module load daint-mc EasyBuild-custom
 
 By default the EasyBuild software and modules on CSCS-installed CRAY will be installed at 
 ```
-$HOME/easybuild/<system-name>/${CRAY_CPU_TARGET}/modules/all
+$HOME/easybuild/<system-name>/${CRAY_CPU_TARGET}
 ``` 
 and for non-CRAY systems
 ```
-$HOME/easybuild/<system-name>/modules/all
+$HOME/easybuild/<system-name>
 ``` 
 where `<system-name>` is the name of the cluster, e. g., `daint`, `brisi`.
 
