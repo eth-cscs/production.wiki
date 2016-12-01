@@ -29,12 +29,12 @@ The variable `EB_CUSTOM_REPOSITORY` is unset when the `EasyBuild-custom` module 
 
 * You can override the default installation folder by setting the `EASYBUILD_PREFIX` variable before loading  the `EasyBuild-custom` module
 ````
-$ export EASYBUILD_PREFIX =/your/preferred/installation/folder
+$ export EASYBUILD_PREFIX=/your/preferred/installation/folder
 $ module load `EasyBuild-custom`
 ```
 * You can override the default CSCS repository folder by setting the `EB_CUSTOM_REPOSITORY` variable before loading the `EasyBuild-custom` module
 ````
-$ export EB_CUSTOM_REPOSITORY =/your/cscs/repository/folder
+$ export EB_CUSTOM_REPOSITORY=/your/cscs/repository/folder
 $ module load `EasyBuild-custom`
 ```
 
@@ -53,10 +53,15 @@ $ module load ProgramModuleName/version
 Note that *ALL* previous section apply to this stage. Therefore any change to the `EASYBUILD_PREFIX` variable should be performed before loading the `EasyBuild-custom` module.
 
 ```
-$ export EASYBUILD_PREFIX =/your/preferred/installation/folder (if set when the desired software was installed)
-$ module use $HOME/easybuild/system/modules/all
-$ module load Module/version
+$ export EASYBUILD_PREFIX=/your/preferred/installation/folder (if set when the desired software was installed)
+$ module load EasyBuild-custom
+$ module load ProgramModuleName/version
 ``` 
+Alternatively, one can use just the easy-built program module directly
+```
+$ module use /your/easybuild_installpath/installation/folder/modules/all
+$ module load ProgramModuleName/version
+```
 
 ## Sharing modules with your group
 
