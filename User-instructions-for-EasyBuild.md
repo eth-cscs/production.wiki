@@ -1,6 +1,6 @@
 ## Set up EasyBuild environment:
 
-At CSCS EasyBuild can be used through the module `EasyBuild-custom`. This modules defines the location of the EasyBuild program, configuration files, recipes and installation directories. The CSCS module also depends on the CPU architecture on CSCS-installed CRAY systems. Therefore the correct software stack has to be loaded in order to allow `EasyBuild-custom` to be used. For example to access the *gpu* software stack (haswell-based) on daint
+At CSCS EasyBuild can be used through the module `EasyBuild-custom`. This modules defines the location of the EasyBuild program, configuration files, recipes and installation directories. The CSCS module depends on the CPU architecture on CSCS-installed CRAY systems. Therefore the correct software stack has to be loaded in order to allow `EasyBuild-custom` to be used. For example to access the *gpu* software stack (haswell-based) on daint
 ```
 $ module load daint-gpu EasyBuild-custom
 ```
