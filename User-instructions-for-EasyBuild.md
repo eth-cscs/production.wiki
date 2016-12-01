@@ -60,9 +60,8 @@ $ module load Module/version
 
 ## Sharing modules with your group
 
-* By default the `EASYBUILD_PREFIX` is set to a folder inside your $HOME. But the $HOME folder is not readable by other users. Therefore you need to allow read-only access to others:
+* By default the `EASYBUILD_PREFIX` is set to a folder inside your $HOME. But the $HOME folder is not readable by other users. Therefore you need to allow read-only access to others
 ```
 $ chmod g+rx $HOME
 ```
-
 or you need to change the `EASYBUILD_PREFIX` variable to point to a folder inside $SCRATCH and re-compile the software.
