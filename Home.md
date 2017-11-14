@@ -4,7 +4,7 @@ This is the CSCS Production Repository on the GitHub, with the list of CSCS prod
 
 Please check the [CSCS User Portal](https://user.cscs.ch) for details on how to use the [EasyBuild framework at CSCS](https://user.cscs.ch/scientific_computing/code_compilation/easybuild_framework).
 
-## Rules to submit a pull request on the [ETH-CSCS GitHub production repository](https://github.com/eth-cscs/production/tree/master):
+## How to submit a pull request:
 
 * add the EasyBuild configuration files to a new branch, including all the dependencies required for the build
 * create and assign yourself a pull request on the GitHub web interface following this convention for the title:
