@@ -8,8 +8,7 @@ Please check the [CSCS User Portal](https://user.cscs.ch) for details on how to 
 
 * add the EasyBuild configuration files to a new branch, including all the required dependencies
 * create and assign yourself a pull request following this policy for the title:
-  1. the title must match a supported system in the list `daint dom kesch leone monch`, otherwise the build will fail immediately;
-  1. you can enclose the system names in square brackets for ease of reading, although this is not required
+  1. the title must match a supported system in the list `daint dom kesch leone monch`, otherwise the build will fail immediately (you can enclose the system names in square brackets for ease of reading, although this is not required)
   1. if the title matches `WIP` ("Work In Progress"), then the test build will fail immediately, as work in progress is not supposed to be tested; 
   1. Dom and Piz Daint can test both software stacks `-gpu`and `-mc` at once: 
     - if the title matches only `${system}-gpu` or `${system}-mc`, only that software stack will be used: 
