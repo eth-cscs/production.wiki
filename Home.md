@@ -18,5 +18,5 @@ Please check the [CSCS User Portal](https://user.cscs.ch) for details on how to 
             * `[dom-gpu,dom-mc] NAMD` will do the same
 1. The CSCS Jenkins project `TestingEB` will test the build of new EasyBuild recipes with respect to the master
 1. If the build is successful, you should __ask for a review__: the pull request will only be merged when approved 
-1. In order to re-trigger the testing of the pull request, add the comment `retest this please` which will notify the `TestingEB` Jenkins project. 
+1. In order to re-trigger the testing of the pull request without committing a change, add the comment `retest this please` which will notify the `TestingEB` Jenkins project. 
 1. (CSCS only) for production builds, please update the appropriate production build list [here](https://github.com/eth-cscs/production/tree/master/jenkins-builds)
