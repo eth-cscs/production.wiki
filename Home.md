@@ -6,10 +6,10 @@ Please check the [CSCS User Portal](https://user.cscs.ch) for details on how to 
 
 ## How to submit a pull request:
 
-1. add the EasyBuild configuration files to a __new branch__, including __all the required dependencies__
-1. create and __assign yourself a pull request__ following this policy for the title:
-    * the title __must match a supported system__ in the list `daint dom kesch leone monch`, otherwise the build will fail immediately (you can enclose the system names in square brackets for the ease of reading, although this is not a strict  requirement)
-    * if the title matches `WIP` ("Work In Progress"), then the test build will fail immediately, as work in progress is not supposed to be tested
+1. Add the EasyBuild configuration files to a __new branch__, including __all the required dependencies__
+1. Create and __assign yourself a pull request__ following this policy for the title:
+    * the title __must match a supported system__ in the list `daint dom kesch leone monch`, otherwise the build will fail immediately. The system names have to be enclosed in square brackets to be distinguished from the actual pull request title and be parsed by the corresponding jenkins project. 
+    * if the title matches `WIP` ("Work In Progress"), then the test build will be aborted immediately, as work in progress is not supposed to be tested
     * Dom and Piz Daint can test both software stacks `-gpu`and `-mc` at once: 
         1. if the title matches only `${system}-gpu` or `${system}-mc`, only that software stack will be used: 
             * `[dom-gpu] NAMD` will build using `-gpu`, `[dom-mc] NAMD` will use `-mc`
