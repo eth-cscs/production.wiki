@@ -2,17 +2,14 @@
 
 ## CUDA dependencies
 
-In order to set options and paths required by builds for Pacal GPUs (nvidia60), the following dependency should be used instead of solely putting `cudatoolkit/...`:
-
+So far, the de facto standard to add CUDA dependencies in build recipes was the module `cudatoolkit/...`. However, this omits setting additional environment variables, e. g. CRAY_ACCEL_TARGET, CRAY_TCMALLOC_MEMFS_FORCE, .... In order to set all options and paths required by builds for Pacal GPUs (nvidia60), the following dependency should be used:
 ```
     dependencies = [
         ...
         ('craype-accel-nvidia60', EXTERNAL_MODULE),
     ]
 ```
-
-This will load the ****default**** versions of the following modules, which are currently available on the system:
-
+The ****default**** versions of the following modules, which are currently available on the system, will be loaded:
 * craype-accel-nvidia60
 * cray-libsci_acc
 * cudatoolkit
