@@ -24,7 +24,7 @@ might be used:
         ('craype-accel-nvidia60', EXTERNAL_MODULE),
     ]
 ```
-Please note that you might get performance issues in some cases, so use it only after careful tests. 
+Please note that you might get performance issues in some cases using this dependency, so use it only after testing it carefully. 
 As a matter of fact, during the build a specific version of _cudatoolkit_ will be used, whereas at runtime the _craype-accel-nvidia60_ dependency will load the __default__ versions of the following modules:
 * craype-accel-nvidia60
 * cray-libsci_acc
