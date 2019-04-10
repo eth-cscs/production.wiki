@@ -44,7 +44,7 @@ For minor changes, e. g. when a new revision of the same cudaversion is installe
         ('cudatoolkit', '%s.85_3.18-6.0.7.0_5.1__g2eb7c52' % cudaversion, EXTERNAL_MODULE),
     ]
 ```
-__NB__: This will fail if the specific _cudatoolkit_ module is not available on the system anymore.
+__NB__: This will fail if the specific `cudatoolkit` module is not available on the system anymore.
 
 ## Python
 
