@@ -15,7 +15,7 @@ The standard way to address CUDA builds is to add the module `cudatoolkit/...` i
     ]
 ```
 
-Sometimes additional environment variables might be required, e. g. CRAY_ACCEL_TARGET, CRAY_TCMALLOC_MEMFS_FORCE, ... 
+Sometimes additional environment variables might be required, e. g. `CRAY_ACCEL_TARGET`, `CRAY_TCMALLOC_MEMFS_FORCE`, ... 
 In order to set all options and paths required by builds for Pascal GPUs (nvidia60), the following dependency 
 might be used:
 ```
@@ -48,7 +48,7 @@ __NB__: This will fail if the specific _cudatoolkit_ module is not available on 
 
 ## Python
 
-Cray provides separate modules for Python 2 and 3. In order to facilitate future version updates it was decided that Python should be referenced as follows in EB recipes:
+Cray provides separate modules for Python 2 and 3. In order to facilitate future version updates it was decided that Python should be referenced as follows in EasyBuild recipes:
 
 ```
     py_maj_ver = '3'
