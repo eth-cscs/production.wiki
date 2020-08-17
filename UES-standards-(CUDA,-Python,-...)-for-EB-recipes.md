@@ -25,12 +25,13 @@ might be used:
     ]
 ```
 Please note that you might get performance issues in some cases using this dependency, so use it only after testing it carefully. 
-As a matter of fact, during the build a specific version of `cudatoolkit` will be used, whereas at runtime the _craype-accel-nvidia60_ dependency will load the __default__ versions of the following modules:
+As a matter of fact, the default version of `cudatoolkit` at the time of the build will be used during the build, whereas the _craype-accel-nvidia60_ dependency will load the __default__ versions of the following modules at runtime:
 * `craype-accel-nvidia60`
 * `cray-libsci_acc`
 * `cudatoolkit`
+Therefore, if your build takes place before a change of the default modules, you will end up running with a different version of `cudatoolkit` with respect to the build.
 
-For minor changes, e. g. when a new revision of the same cudaversion is installed, this should work in most of the cases. Should you absolutely require a specific version of _cudatoolkit_, please change the 'cudatoolkit' entry from `builddependencies -> dependencies` and include the specific version, as shown in the following example:
+For minor changes, e.g. when a new revision of the same cudaversion is installed, this should work in most of the cases. Should you absolutely require a specific version of _cudatoolkit_, please change the 'cudatoolkit' entry from `builddependencies -> dependencies` and include the specific version, as shown in the following example:
 
 ```
     version = ...
