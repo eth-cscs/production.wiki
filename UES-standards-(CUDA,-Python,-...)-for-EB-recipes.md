@@ -2,16 +2,16 @@
 
 ## CUDA dependencies
 
-The standard way to address CUDA builds is to add the module `cudatoolkit/...` in `builddependencies` as below:
+The standard way to address CUDA builds is to add the module `cudatoolkit` in `builddependencies` as below:
+
 ```
     version = ...
-    cudaversion = 9.1
-    versionsuffix = '-cuda-%s' % cudaversion
+    versionsuffix = '-cuda'
 
     ...
     builddependencies=[
         ...
-        ('cudatoolkit', '%s.85_3.18-6.0.7.0_5.1__g2eb7c52' % cudaversion, EXTERNAL_MODULE),
+        ('cudatoolkit', EXTERNAL_MODULE),
     ]
 ```
 
@@ -30,7 +30,7 @@ As a matter of fact, during the build a specific version of `cudatoolkit` will b
 * `cray-libsci_acc`
 * `cudatoolkit`
 
-For minor changes, e. g. when a new revision of the same cudaversion is installed, this should work in most of the cases. Should you absolutely require a specific version of _cudatoolkit_, please change the 'cudatoolkit/...' entry from `builddependencies -> dependencies`, as shown in the following example:
+For minor changes, e. g. when a new revision of the same cudaversion is installed, this should work in most of the cases. Should you absolutely require a specific version of _cudatoolkit_, please change the 'cudatoolkit' entry from `builddependencies -> dependencies` and include the specific version, as shown in the following example:
 
 ```
     version = ...
@@ -41,22 +41,31 @@ For minor changes, e. g. when a new revision of the same cudaversion is installe
     dependencies=[
         ...
         ('craype-accel-nvidia60', EXTERNAL_MODULE),
-        ('cudatoolkit', '%s.85_3.18-6.0.7.0_5.1__g2eb7c52' % cudaversion, EXTERNAL_MODULE),
+        ('cudatoolkit/9.1.85_3.18-6.0.7.0_5.1__g2eb7c52', EXTERNAL_MODULE),
     ]
 ```
 __NB__: This will fail if the specific `cudatoolkit` module is not available on the system anymore.
 
+Since EasyBuild 4.2.2, the [template parameters](https://easybuild.readthedocs.io/en/latest/version-specific/easyconfig_templates.html) `cudaver`, `cudashortver`, `cudamajver` and `cudaminver` are available when you have `CUDA`/`cudatoolkit` in the dependencies or builddependencies. Ideally use these variables and hardcode the version of cuda only in the dependency.
+
+
 ## Python
 
-Cray provides separate modules for Python 2 and 3. In order to facilitate future version updates it was decided that Python should be referenced as follows in EasyBuild recipes:
+Since `cdt/20.08` cray provides module only for Python 3. When you need the default version of the cdt, you can include the dependency as shown below:
 
 ```
-    py_maj_ver = '3'
-    py_min_ver = '6'
-    py_rev_ver = '1.1'
-
-    pyshortver = "%s.%s" % (py_maj_ver, py_min_ver)
-    pyver      = "%s.%s.%s" % (py_maj_ver, py_min_ver, py_rev_ver)
+dependencies = [
+    ('cray-python', EXTERNAL_MODULE),
+    ...
+]
 ```
 
-`pyver` and `pyshortver` are conform to EasyBuild (see [easyconfig templates](https://easybuild.readthedocs.io/en/latest/version-specific/easyconfig_templates.html)).
+If you need a different version of `Python` include the full version in the dependencies like this:
+```
+dependencies = [
+    ('cray-python/3.8.2.1', EXTERNAL_MODULE),
+    ...
+]
+```
+
+and use the templates `pyver`, `pyshortver`, `pymajver` and `pyminver` whenever needed. The template parameters should work as long as `Python` or `cray-python` are included in the direct dependencies/builddependencies of the recipe.
