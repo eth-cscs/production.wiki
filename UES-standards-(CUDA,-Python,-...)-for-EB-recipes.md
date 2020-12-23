@@ -53,7 +53,7 @@ Since EasyBuild 4.2.2, the [template parameters](https://easybuild.readthedocs.i
 
 ## Python
 
-Since `cdt/20.08` cray provides module only for Python 3. When you need the default version of the cdt, you can include the dependency as shown below:
+As of August 2020, the Cray Programming Environment (`cdt/20.08`) provides module only for Python 3. When you need the default version of the cdt, you can include the dependency as shown below:
 
 ```
 dependencies = [
