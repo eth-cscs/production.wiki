@@ -31,7 +31,7 @@ As a matter of fact, the default version of `cudatoolkit` at the time of the bui
 * `cudatoolkit`
 Therefore, if your build takes place before a change of the default modules, you will end up running with a different version of `cudatoolkit` with respect to the build.
 
-For minor changes, e.g. when a new revision of the same cudaversion is installed, this should work in most of the cases. Should you absolutely require a specific version of _cudatoolkit_, please change the 'cudatoolkit' entry from `builddependencies -> dependencies` and include the specific version, as shown in the following example:
+For minor changes, e.g. when a new revision of the same cudaversion is installed, this should work in most of the cases. Should you absolutely require a specific version of _cudatoolkit_, you can change the 'cudatoolkit' entry from `builddependencies -> dependencies` and include the specific version, as shown in the following example:
 
 ```
     version = ...
@@ -45,7 +45,8 @@ For minor changes, e.g. when a new revision of the same cudaversion is installed
         ('cudatoolkit/9.1.85_3.18-6.0.7.0_5.1__g2eb7c52', EXTERNAL_MODULE),
     ]
 ```
-__NB__: This will fail if the specific `cudatoolkit` module is not available on the system anymore.
+__NB__: This script will fail if the specific `cudatoolkit` module is not available on the system any longer. 
+Please also note that hard-coding CUDA versions might break the automated update workflows of the software stack.
 
 Since EasyBuild 4.2.2, the [template parameters](https://easybuild.readthedocs.io/en/latest/version-specific/easyconfig_templates.html) `cudaver`, `cudashortver`, `cudamajver` and `cudaminver` are available when you have `CUDA`/`cudatoolkit` in the dependencies or builddependencies. Ideally use these variables and hardcode the version of cuda only in the dependency.
 
